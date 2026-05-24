@@ -110,7 +110,7 @@ mediAI/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/aaryannighut/MediAI.git
+git clone https://github.com/AaryaNighut/MediAI.git
 cd mediai
 ```
 
